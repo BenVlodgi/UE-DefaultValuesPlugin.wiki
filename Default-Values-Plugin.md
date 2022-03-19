@@ -1,5 +1,3 @@
-# Default Values Plugin
-
 ## About
 
 Lightweight library provides default value nodes for common value types.
