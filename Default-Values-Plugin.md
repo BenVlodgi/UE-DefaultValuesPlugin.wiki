@@ -1,3 +1,6 @@
+## Connect & Support
+Join the [Dream Seed Discord](https://discord.gg/fn77ZPA) to ask questions about my Unreal Engine Content.
+
 ## About
 
 Lightweight library provides default value nodes for common value types.
