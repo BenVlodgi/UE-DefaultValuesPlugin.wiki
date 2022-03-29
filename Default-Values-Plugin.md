@@ -3,36 +3,17 @@ Join the [Dream Seed Discord](https://discord.gg/fn77ZPA) to ask questions about
 
 ## About
 
-Lightweight library provides default value nodes for common value types.
+Lightweight library provides default value node for use in Blueprints.
 
 Use defaults to simplify your blueprint code and write code that is more clearly intentional.
 
 By specifying that you want to use the default value for a parameter, you communicate to the future reader of the code that you want to use the default value instead of a pin being disconnected by accident.
 
+- Default Value node provides the unset value for the connected type.
+- Also includes Default Scale node which provides simple access to (1, 1, 1).
 
 
-![Default Value Nodes](https://user-images.githubusercontent.com/1462374/159127575-f0df179c-1d8d-4c75-a8d6-56c127c0adcf.png)
-
-Default Values provided for the following types:
-- Bool
-- Byte
-- Int
-- Int 64
-- Float
-- Name
-- String
-- Text
-- Vector
-- Scale Vector
-- Rotator
-- Transform
-- Quat
-- Int Vector
-- Int Point
-- Vector 2D
-- Vector 4
-- Matrix
-- Plane
+![Preview Nodes V2 short](https://user-images.githubusercontent.com/1462374/160649140-19da03e5-2914-4afa-ba4b-c80c15e13014.png)
 
 ## Usage Examples
 ![Useage 1](https://user-images.githubusercontent.com/1462374/159129070-67764fb5-1f47-4ae3-9f7a-43e0bce0755b.png)
