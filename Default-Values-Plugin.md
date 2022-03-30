@@ -1,6 +1,10 @@
 ## Connect & Support
 Join the [Dream Seed Discord](https://discord.gg/fn77ZPA) to ask questions about my Unreal Engine Content.
 
+## Download
+- [GitHub](https://github.com/BenVlodgi/UE-DefaultValuesPlugin/releases)
+- [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/product/default-values)
+
 ## About
 
 Lightweight library provides default value node for use in Blueprints.
