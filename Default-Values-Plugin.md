@@ -24,3 +24,9 @@ By specifying that you want to use the default value for a parameter, you commun
 ![Useage 2](https://user-images.githubusercontent.com/1462374/159129074-3d663e54-e60d-454f-98c3-9b1ee24440ae.png)
 ![Useage 3](https://user-images.githubusercontent.com/1462374/159129507-062c419c-2fd3-424a-bd32-b69476eabaa2.png)
 
+## Implementation
+This is the code for the `Default` macro. It's well-documented, and fairly simple in concept. You're welcome to copy the node elements into your own project instead of installing the plugin.
+![Implementation](https://user-images.githubusercontent.com/1462374/161754749-4fe96c2e-c6d9-4d20-8cd7-d4aae6a0d186.png)
+
+
+
